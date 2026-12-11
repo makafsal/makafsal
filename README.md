@@ -1,22 +1,45 @@
-# 👋 Hi, I’m Afsal! 😀🤝
+# Hey, I'm Afsal! 👋
 
-- 🥷 A full-stack developer.
-- 🧑‍💻 [Carbon for IBM Products](https://github.com/carbon-design-system/ibm-products) contributor.
-- 🖌️ Proven skills in UI design.
-- 🎯 Experienced in React, Angular, Lit (Web components), SPFx (SharePoint), NestJS, Cassandra.
-- 🎨 Proficient in design tools: Figma, Adobe Photoshop, Illustrator, and Inkscape.
-- 📖 Passionate about exploring and understanding new technologies & skills 😋.
-- 💞️ Open to collaboration on any project as I love learning new tech 😍.
-- 📫 How to reach me <a href="mailto:makafsal@gmail.com">makafsal@gmail.com</a>
+**Frontend Engineer · Open Source Contributor**
 
-# 🏅 Certificates & Badges
-🎖️ [Credly](https://www.credly.com/users/afsal.k/badges) <br />
-📝 [Certifications List](https://www.linkedin.com/in/afsal-k-950b20135/details/certifications/)
+I enjoy building intuitive, accessible, and scalable user experiences. I'm passionate about frontend architecture, design systems, developer tooling, and exploring how AI can make software development better.
 
-# 🛠️ Skills
-<img src="https://skillicons.dev/icons?i=js,ts,react,angular,nest,html,css,scss,redux,rxjs,cassandra,figma,ai,photoshop" />
+### 💻 What I Do
 
-<!---
-makafsal/makafsal is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- 🧩 **Frontend Engineering:** Building scalable UI architectures and reusable components with React, Angular, Lit, and Web Components.
+- 🌐 **Open Source:** Active contributor to the [Carbon Design System](https://github.com/carbon-design-system) ecosystem, across multiple repositories and component libraries.
+- 🤖 **AI & Developer Experience:** Exploring AI-assisted engineering, intelligent developer workflows, and practical applications of AI in software development.
+- 🛠️ **Full Stack:** Experience with NestJS, Cassandra, and modern web technologies.
+
+### 🚀 Things I'm Building
+
+- 🔬 **[Viewev](https://github.com/viewev/viewev)** — An open-source visual regression testing tool for Storybook, helping teams catch unintended UI changes without expensive visual testing subscriptions.
+
+### 🛠️ Tech Stack & Tools
+
+**Frontend & Languages**
+
+<img src="https://skillicons.dev/icons?i=js,ts,react,angular,lit,html,css,scss,redux,rxjs" />
+
+**Backend & Data**
+
+<img src="https://skillicons.dev/icons?i=nodejs,nest,cassandra" />
+
+**Design & Creative Tools**
+
+<img src="https://skillicons.dev/icons?i=figma,illustrator,photoshop" />
+
+### 🏅 Certifications
+
+- 🎖️ [Credly Badges](https://www.credly.com/users/afsal.k/badges)
+- 📜 [LinkedIn Certifications](https://www.linkedin.com/in/afsal-k-950b20135/details/certifications/)
+
+### 🤝 Let's Connect
+
+Always happy to connect with fellow developers, exchange ideas, collaborate on interesting projects, and contribute to open source.
+
+📫 **Email:** [makafsal@gmail.com](mailto:makafsal@gmail.com)
+
+---
+
+*Always curious. Always building. Always learning.* 🚀
